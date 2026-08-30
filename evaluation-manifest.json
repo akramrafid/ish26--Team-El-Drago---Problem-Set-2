@@ -4,9 +4,15 @@
   "problemId": "P08",
   "problemName": "School Result Processing and GPA Engine",
   "status": "ready",
+  "submissionFile": "SUBMISSION.md",
   "entrypoints": {
     "application": "apps/web",
-    "source": "src"
+    "source": "src",
+    "web": "/",
+    "ledger": "/ledger",
+    "checkingLists": "/checking",
+    "ruleConfiguration": "/admin",
+    "health": "/api/health"
   },
   "requiredFeatures": [
     "deterministic-gpa-engine",
